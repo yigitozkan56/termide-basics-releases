@@ -1,0 +1,34 @@
+{
+  "version": "1.0.0",
+  "releaseDate": "2026-11-26",
+  "publishedAt": "2026-11-26T18:00:48.503Z",
+  "company": "Terminan Code",
+  "product": "Termide Basics",
+  "channel": "basics",
+  "repository": "yigitozkan56/termide-basics-releases",
+  "installerName": "termide-basics-setup.exe",
+  "sizeBytes": 136819058,
+  "sha256": "fa4c57b54e4af479a8f4b69705f92d4e0e76dccfb1b63b9cc92668c0f120a07d",
+  "signature": "lwOgrXI8+Jlx9HXh78PHLwTjyB54MLAAftid10RmzZytpuNp4XPQVnorVBAsaTdG0p83Nw0AGbvY9aj4EiXfAg==",
+  "signatureAlgorithm": "Ed25519-SHA256",
+  "keyId": "terminan-basics-v1",
+  "downloadUrl": "https://github.com/yigitozkan56/termide-basics-releases/releases/latest/download/termide-basics-setup.exe",
+  "releaseUrl": "https://github.com/yigitozkan56/termide-basics-releases/releases/tag/v1.0.0",
+  "portable": {
+    "fileName": "termide-basics-portable.zip",
+    "sizeBytes": 197055182,
+    "sha256": "331c0725bbbffedf254c3e8b67c3b4f66271e1887298f6050a3d5ed500b76b83",
+    "signature": "mXfiBH0k9ce6b3a+sjMNal1sqGlHS93rCosON4WSOuLTU1FaXZb4JOqHwmCqK4HgrWeBjhDk2up4/GeAGug8AQ==",
+    "downloadUrl": "https://github.com/yigitozkan56/termide-basics-releases/releases/latest/download/termide-basics-portable.zip"
+  },
+  "changelogTr": [
+    "Termide Basics için bağımsız GitHub Release dağıtım kanalı (yigitozkan56/termide-basics-releases) ve Kırmızı Kedi ikon seti yayınlandı",
+    "Ed25519 + SHA-256 imzalı termide-basics-latest.json manifesti ile tam otomatik uygulama içi güncelleme ve --update sihirbazı eklendi",
+    "Kurulum gerektirmeyen taşınabilir sürüm (termide-basics-portable.zip), 54 tema ve 10 dil desteği ile kullanıma sunuldu"
+  ],
+  "changelogEn": [
+    "Launched independent Termide Basics GitHub Release channel (yigitozkan56/termide-basics-releases) with Red Cat identity suite",
+    "Added Ed25519 + SHA-256 signed termide-basics-latest.json manifest, red-cat update notifications, and --update wizard preserving settings, 54 themes, 10 languages & projects",
+    "Published portable ZIP distribution (termide-basics-portable.zip) alongside Windows installer (termide-basics-setup.exe)"
+  ]
+}
